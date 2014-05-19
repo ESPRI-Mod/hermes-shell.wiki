@@ -1,0 +1,2 @@
+* [CentOS 6.5](https://github.com/momipsl/prodiguer-shell/blob/master/os/setup_web_server_centos.sh)  
+* [Scientific Linux 6.5](https://github.com/momipsl/prodiguer-shell/blob/master/os/setup_web_server_centos.sh)  
