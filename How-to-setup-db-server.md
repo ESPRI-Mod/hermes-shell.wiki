@@ -1,0 +1,2 @@
+* [CentOS 6.5](https://github.com/Prodiguer/prodiguer-shell/blob/master/os/setup_db_server_centos.sh)  
+* [Scientific Linux 6.5](https://github.com/Prodiguer/prodiguer-shell/blob/master/os/setup_db_server_centos.sh)  
