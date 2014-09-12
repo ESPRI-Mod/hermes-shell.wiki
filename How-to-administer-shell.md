@@ -16,7 +16,7 @@ This will create a config file: _$HOME/.prodiguer_.  If you plan to run server s
 ./prodiguer/exec.sh stack-install
 ```
 
-**Step 4: Create alias**
+**Step 4: Create alias**  
 Once installed add the following line to your bash profile file ($HOME/.bash_profile):
 ```
 alias prodiguer='YOUR_WORKING_DIRECTORY/prodiguer/exec.sh
