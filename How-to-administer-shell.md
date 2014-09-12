@@ -1,4 +1,5 @@
 ## Installing  
+**Step 1: Download source code from GitHub**
 ```
 cd YOUR_WORKING_DIRECTORY  
 git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
