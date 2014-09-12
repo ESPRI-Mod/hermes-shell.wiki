@@ -3,12 +3,24 @@
 ```
 cd YOUR_WORKING_DIRECTORY  
 git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
+```
+
+**Step 2: Run bootstrapper**
+```
 ./prodiguer/exec.sh stack-bootstrap
+```
+This will create the following config file ($HOME/.prodiguer).  If you plan to run server side processes then you may need to edit this file.
+
+**Step 3: Run installer**
+```
 ./prodiguer/exec.sh stack-install
 ```
 
+**Step 4: Create alias**
 Once installed add the following line to your bash profile file ($HOME/.bash_profile):
-`alias prodiguer='YOUR_WORKING_DIRECTORY/prodiguer/exec.sh'`
+```
+alias prodiguer='YOUR_WORKING_DIRECTORY/prodiguer/exec.sh
+```
 
 
 ## Updating
