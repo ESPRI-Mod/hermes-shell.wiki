@@ -2,9 +2,13 @@
 ```
 cd YOUR_WORKING_DIRECTORY  
 git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
-./prodiguer/exec.sh bootstrap
-./prodiguer/exec.sh install
+./prodiguer/exec.sh stack-bootstrap
+./prodiguer/exec.sh stack-install
 ```
+
+Once installed add the following line to your bash profile file ($HOME/.bash_profile):
+`alias prodiguer='/Users/macg/dev/prodiguer/exec.sh'`
+
 
 ## Updating
 ```
