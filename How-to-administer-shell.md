@@ -13,11 +13,11 @@ Once installed add the following line to your bash profile file ($HOME/.bash_pro
 ## Updating
 ```
 cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh update
+./prodiguer/exec.sh stack-update
 ```
 
 ## Uninstalling
 ```
 cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh uninstall
+./prodiguer/exec.sh stack-uninstall
 ```
