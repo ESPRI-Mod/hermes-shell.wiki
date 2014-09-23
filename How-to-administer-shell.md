@@ -19,10 +19,10 @@ If you plan to run server side processes then you will need to edit these file t
 ./prodiguer/exec.sh stack-install
 ```
 
-**Step 4: Create alias**  
-Once installed add the following line to your bash profile file ($HOME/.bash_profile):
+**Step 4: Create aliases**  
+To setup Prodiguer command line aliases add the following line to your bash profile file ($HOME/.bash_profile):
 ```
-alias prodiguer='YOUR_WORKING_DIRECTORY/prodiguer/exec.sh
+test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases
 ```
 
 
