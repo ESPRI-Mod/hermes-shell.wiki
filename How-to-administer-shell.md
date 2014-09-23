@@ -9,7 +9,10 @@ git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 ```
 ./prodiguer/exec.sh stack-bootstrap
 ```
-This will create a config file: _$HOME/.prodiguer_.  If you plan to run server side processes then you will need to edit this file to reflect the setup of your environment.
+This will create the following config files in ./prodiguer/ops/config:  
+1. prodiguer.json  
+2. prodiguer.sh  
+If you plan to run server side processes then you will need to edit these file to reflect the setup of your environment.
 
 **Step 3: Run installer**
 ```
