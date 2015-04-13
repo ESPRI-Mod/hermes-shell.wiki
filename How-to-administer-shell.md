@@ -6,6 +6,10 @@ git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 ```
 
 **Step 2: Activate aliases**  
+To activate Prodiguer command line aliases:
+```
+source YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases
+```
 To setup Prodiguer command line aliases add the following line to your bash profile file ($HOME/.bash_profile):
 ```
 test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases
