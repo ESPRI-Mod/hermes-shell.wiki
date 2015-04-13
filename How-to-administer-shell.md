@@ -31,14 +31,15 @@ prodiguer-stack-install
 
 
 ## Updating
+To update the full stack including virtual environment(s) then:
 ```
 prodiguer-stack-update
 ```
-If you wish to update only the source code and shell then:  
+To update only the source code and shell then:  
 ```
 prodiguer-stack-update-source
 ```
-If you only wish to update the shell then:
+To update only the shell then:
 ```
 prodiguer-stack-update-shell
 ```
