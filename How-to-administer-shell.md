@@ -31,8 +31,8 @@ N.B. the prodiguoer-os-setup command is not fully tested @ 13-04-2015.
 prodiguer-stack-bootstrap
 ```
 This will create the following config files in ./prodiguer/ops/config:  
-1. prodiguer.json  
-2. prodiguer.sh  
+&nbsp;&nbsp;&nbsp;1. prodiguer.json  
+&nbsp;&nbsp;&nbsp;2. prodiguer.sh  
 If you plan to run server side processes then you will need to edit these file to reflect the setup of your environment.
 
 **Step 6: Run installer**
