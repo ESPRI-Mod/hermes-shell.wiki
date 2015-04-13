@@ -44,6 +44,7 @@ To update only the shell then:
 prodiguer-stack-update-shell
 ```
 ## Uninstalling
+To uninstall the full stack including virtual environment(s) then:
 ```
 prodiguer-stack-uninstall
 ```
