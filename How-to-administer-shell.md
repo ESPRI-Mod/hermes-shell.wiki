@@ -18,7 +18,6 @@ If you plan to run server side processes then you will need to edit these file t
 ```
 ./prodiguer/exec.sh stack-install
 ```
-
 **Step 4: Create aliases**  
 To setup Prodiguer command line aliases add the following line to your bash profile file ($HOME/.bash_profile):
 ```
@@ -31,7 +30,16 @@ test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIR
 cd YOUR_WORKING_DIRECTORY  
 ./prodiguer/exec.sh stack-update
 ```
-
+If you only wish to update the shell then:
+```
+cd YOUR_WORKING_DIRECTORY  
+./prodiguer/exec.sh stack-update-shell
+```
+If you wish to update only the source code and not the virtual environment(s) then:  
+```
+cd YOUR_WORKING_DIRECTORY  
+./prodiguer/exec.sh stack-update-source
+```
 ## Uninstalling
 ```
 cd YOUR_WORKING_DIRECTORY  
