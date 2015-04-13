@@ -1,6 +1,8 @@
 ## Installing  
-**Step 1: Install system dependencies**
-Depending upon the type of server you wish to setup (i.e. db, mq or web) then you will need to install system wide dependencies.  
+**Step 1: Install git**
+```
+yum install git 
+```
 
 **Step 2: Download source code from GitHub**
 ```
@@ -18,7 +20,13 @@ To make Prodiguer commands available from your shell add the following line to y
 test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases
 ```
 
-**Step 4: Run bootstrapper**
+**Step 4: Install system dependencies**
+Depending upon the type of machine you wish to setup (i.e. db, mq or web) then you will need to install system wide dependencies.  
+```
+prodiguer-os-setup centos SERVER-TYPE
+```
+
+**Step 5: Run bootstrapper**
 ```
 prodiguer-stack-bootstrap
 ```
@@ -27,7 +35,7 @@ This will create the following config files in ./prodiguer/ops/config:
 2. prodiguer.sh  
 If you plan to run server side processes then you will need to edit these file to reflect the setup of your environment.
 
-**Step 5: Run installer**
+**Step 6: Run installer**
 ```
 prodiguer-stack-install
 ```
