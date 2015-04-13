@@ -1,7 +1,8 @@
-To execute a shell command then first activate the command aliases:
+1. Activate command aliases:
 ```
 source YOUR_WORKING_DIRECTORY/prodiguer/aliases.sh
 ```
 
-Once the aliases are activated then type 'prodiguer-' followed by the tab key to see the list of supported commands:
+2.   Type 'prodiguer-' (followed by the tab key) to see list of available commands.
 
+3.  Type 'help-prodiguer-' (followed by the tab key) to see help text for available commands.
