@@ -39,8 +39,6 @@ If you plan to run server side processes then you will need to edit these file t
 ```
 prodiguer-stack-install
 ```
-
-
 ## Updating
 To update the full stack including virtual environment(s) then:
 ```
