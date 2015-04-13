@@ -30,15 +30,15 @@ test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIR
 cd YOUR_WORKING_DIRECTORY  
 ./prodiguer/exec.sh stack-update
 ```
+If you wish to update only the source code and shell then:  
+```
+cd YOUR_WORKING_DIRECTORY  
+./prodiguer/exec.sh stack-update-source
+```
 If you only wish to update the shell then:
 ```
 cd YOUR_WORKING_DIRECTORY  
 ./prodiguer/exec.sh stack-update-shell
-```
-If you wish to update only the source code and not the virtual environment(s) then:  
-```
-cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh stack-update-source
 ```
 ## Uninstalling
 ```
