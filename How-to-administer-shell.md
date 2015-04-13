@@ -17,7 +17,7 @@ test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIR
 
 **Step 3: Run bootstrapper**
 ```
-./prodiguer/exec.sh stack-bootstrap
+prodiguer-stack-bootstrap
 ```
 This will create the following config files in ./prodiguer/ops/config:  
 1. prodiguer.json  
@@ -26,27 +26,23 @@ If you plan to run server side processes then you will need to edit these file t
 
 **Step 4: Run installer**
 ```
-./prodiguer/exec.sh stack-install
+prodiguer-stack-install
 ```
 
 
 ## Updating
 ```
-cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh stack-update
+prodiguer-stack-update
 ```
 If you wish to update only the source code and shell then:  
 ```
-cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh stack-update-source
+prodiguer-stack-update-source
 ```
 If you only wish to update the shell then:
 ```
-cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh stack-update-shell
+prodiguer-stack-update-shell
 ```
 ## Uninstalling
 ```
-cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh stack-uninstall
+prodiguer-stack-uninstall
 ```
