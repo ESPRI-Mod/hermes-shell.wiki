@@ -1,44 +1,28 @@
-Once installed you can execute a supported shell command as follows:
+To execute a shell command then first activate the command aliases:
 ```
-cd YOUR_WORKING_DIRECTORY  
-./prodiguer/exec.sh COMMAND_NAME COMMAND_ARG
+source YOUR_WORKING_DIRECTORY/prodiguer/aliases.sh
 ```
-**Note** - most commands will not require an argument.
 
-## Supported commands
-
-### help
-Displays command help text.
-
-### run-api
-Launches prodiguer-api web application.  **Note** - not yet implemented.  
-
-### run-db-install
-Runs database installation. Creates & initialises 2 databases: **prodiguer** & **prodiguer_test**.  Create the following database roles:  **prodiguer_db_admin** & **prodiguer_db_user**
-
-### run-db-backup
-Backs up prodiguer databases.  **Note** - default backup location is _prodiguer/db/backups_.
-
-### run-db-restore
-Restores prodiguer databases.  **Note** - not yet implemented.
-
-### run-db-uninstall
-Uninstalls (i.e. deletes) prodiguer databases and roles.  Performs a backup prior to deletion.
-
-### run-tests
-Executes the set of prodiguer automated tests.  This command supports the following arguments so as to run specific tests:
-* **all** - executes all tests.  
-* **main** - executes main tests.  
-* **api** - executes all api tests.  
-* **api-utils-ep** - executes api endpoint tests.  
-* **api-utils-ws** - executes api web-socket tests. 
-* **api-metric** - executes api simulation metrics tests.  
-* **cv** - executes controlled vocabulary tests.  
-* **db** - executes all database tests.  
-* **db-main** - executes main database tests.  
-* **db-mq-hooks** - executes database message queue hook related tests.  
-* **db-types** - executes database table type tests.  
-* **mq** - executes all message queue tests  
-* **u** - executes tests over all utility functions  
-* **u-config** - executes tests over configuration utility functions  
-* **u-convert** - executes tests over conversion utility functions    
+Once the aliases are activated then type 'prodiguer-' followed by the tab key to see the list of supported commands:
+```
+prodiguer-client-metrics-add            prodiguer-db-pgres-restore              prodiguer-reset-4
+prodiguer-client-metrics-add-batch      prodiguer-db-pgres-uninstall            prodiguer-reset-5
+prodiguer-client-metrics-delete         prodiguer-db-reset                      prodiguer-reset-6
+prodiguer-client-metrics-fetch          prodiguer-mq-configure                  prodiguer-reset-test
+prodiguer-client-metrics-fetch-columns  prodiguer-mq-consume                    prodiguer-seed-mq
+prodiguer-client-metrics-fetch-count    prodiguer-mq-daemons-init               prodiguer-stack-bootstrap
+prodiguer-client-metrics-fetch-file     prodiguer-mq-daemons-kill               prodiguer-stack-config-commit
+prodiguer-client-metrics-fetch-list     prodiguer-mq-daemons-refresh            prodiguer-stack-config-decrypt
+prodiguer-client-metrics-fetch-setup    prodiguer-mq-daemons-restart            prodiguer-stack-config-encrypt
+prodiguer-client-metrics-format         prodiguer-mq-daemons-start              prodiguer-stack-install
+prodiguer-client-metrics-rename         prodiguer-mq-daemons-status             prodiguer-stack-uninstall
+prodiguer-client-metrics-set-hashes     prodiguer-mq-daemons-stop               prodiguer-stack-uninstall-repo
+prodiguer-client-ops-heartbeat          prodiguer-mq-produce                    prodiguer-stack-update
+prodiguer-client-ops-list-endpoints     prodiguer-mq-purge                      prodiguer-stack-update-repo
+prodiguer-cv-git-pull                   prodiguer-mq-reset                      prodiguer-stack-update-repos
+prodiguer-cv-git-push                   prodiguer-mq-server                     prodiguer-stack-update-shell
+prodiguer-cv-git-setup                  prodiguer-os-setup                      prodiguer-stack-update-source
+prodiguer-db-pgres-backup               prodiguer-reset-1                       prodiguer-stack-update-venv
+prodiguer-db-pgres-install              prodiguer-reset-2                       prodiguer-stack-update-venvs
+prodiguer-db-pgres-reset                prodiguer-reset-3                       prodiguer-web-api
+```
