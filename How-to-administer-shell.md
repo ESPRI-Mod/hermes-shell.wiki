@@ -21,11 +21,11 @@ test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIR
 ```
 
 **Step 4: Install system dependencies**
-Depending upon the type of machine you wish to setup (i.e. db, mq or web) then you will need to install system wide dependencies.  
+Depending upon the type of server you wish to setup (i.e. db, mq or web) then you will need to install system wide dependencies.  
 ```
 prodiguer-os-setup centos SERVER-TYPE
 ```
-
+N.B. the prodiguoer-os-setup command is not fully tested @ 13-04-2015.  
 **Step 5: Run bootstrapper**
 ```
 prodiguer-stack-bootstrap
