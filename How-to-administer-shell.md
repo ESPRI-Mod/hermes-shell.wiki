@@ -1,16 +1,14 @@
 ## Installing  
-**Step 1: Install git**
-```
-yum install git 
-```
+**Pre-requisite: git**
+Ensure that the git client is installed upon your system.  
 
-**Step 2: Download source code from GitHub**
+**Step 1: Download source code from GitHub**
 ```
 cd /opt  
 git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 ```
 
-**Step 3: Activate aliases**  
+**Step 2: Activate aliases**  
 To activate Prodiguer command line aliases:
 ```
 source /opt/prodiguer/aliases.sh
@@ -20,13 +18,7 @@ To make Prodiguer commands available from your shell add the following line to y
 source /opt/prodiguer/aliases.sh
 ```
 
-**Step 4: Install system dependencies**
-Depending upon the type of server you wish to setup (i.e. db, mq or web) then you will need to install system wide dependencies.  
-```
-prodiguer-os-setup centos SERVER-TYPE
-```
-N.B. the prodiguoer-os-setup command is not fully tested @ 13-04-2015.  
-**Step 5: Run bootstrapper**
+**Step 4: Run bootstrapper**
 ```
 prodiguer-stack-bootstrap
 ```
@@ -35,7 +27,7 @@ This will create the following config files in ./prodiguer/ops/config:
 &nbsp;&nbsp;&nbsp;2. prodiguer.sh  
 If you plan to run server side processes then you will need to edit these file to reflect the setup of your environment.
 
-**Step 6: Run installer**
+**Step 5: Run installer**
 ```
 prodiguer-stack-install
 ```
@@ -57,3 +49,10 @@ To uninstall the full stack including virtual environment(s) then:
 ```
 prodiguer-stack-uninstall
 ```
+
+**Step 4: Install system dependencies**
+Depending upon the type of server you wish to setup (i.e. db, mq or web) then you will need to install system wide dependencies.  
+```
+prodiguer-os-setup centos SERVER-TYPE
+```
+N.B. the prodiguoer-os-setup command is not fully tested @ 13-04-2015.  
