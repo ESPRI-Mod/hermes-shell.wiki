@@ -10,14 +10,10 @@ git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 ```
 
 **Step 2: Activate aliases**  
-To activate Prodiguer command line aliases:
 ```
 source /opt/prodiguer/aliases.sh
 ```
-To make Prodiguer commands available from your shell add the following line to your bash profile file ($HOME/.bash_profile):
-```
-source /opt/prodiguer/aliases.sh
-```
+You are advised to add this to your bash profile file ($HOME/.bash_profile):
 
 **Step 4: Run bootstrapper**
 ```
