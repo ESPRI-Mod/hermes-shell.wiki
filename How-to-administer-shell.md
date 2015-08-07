@@ -13,7 +13,7 @@ git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 **Step 3: Activate aliases**  
 To activate Prodiguer command line aliases:
 ```
-source ./prodiguer/exec.aliases
+source ./prodiguer/aliases.sh
 ```
 To make Prodiguer commands available from your shell add the following line to your bash profile file ($HOME/.bash_profile):
 ```
