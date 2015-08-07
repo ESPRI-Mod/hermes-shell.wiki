@@ -13,9 +13,9 @@ git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 ```
 source /opt/prodiguer/aliases.sh
 ```
-You are advised to add this to your bash profile file ($HOME/.bash_profile):
+Note - You are advised to add this to your bash profile file ($HOME/.bash_profile):
 
-**Step 4: Run bootstrapper**
+**Step 3: Run bootstrapper**
 ```
 prodiguer-stack-bootstrap
 ```
