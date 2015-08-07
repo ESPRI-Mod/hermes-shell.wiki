@@ -1,6 +1,6 @@
 ## Installing  
 
-**Pre-requisite**  
+**Pre-requisites**  
 Ensure that the git client is installed upon your system.  
 
 **Step 1: Download source code from GitHub**
@@ -29,27 +29,16 @@ If you plan to run server side processes then you will need to edit these file t
 prodiguer-stack-install
 ```
 ## Updating
-To update the full stack including virtual environment(s) then:
-```
-prodiguer-stack-update
-```
-To update only the source code and shell then:  
+To update only the source code then:  
 ```
 prodiguer-stack-update-source
 ```
-To update only the shell then:
+To update the source code and virtual environment(s) then:
 ```
-prodiguer-stack-update-shell
+prodiguer-stack-update
 ```
 ## Uninstalling
 To uninstall the full stack including virtual environment(s) then:
 ```
 prodiguer-stack-uninstall
 ```
-
-**Step 4: Install system dependencies**
-Depending upon the type of server you wish to setup (i.e. db, mq or web) then you will need to install system wide dependencies.  
-```
-prodiguer-os-setup centos SERVER-TYPE
-```
-N.B. the prodiguoer-os-setup command is not fully tested @ 13-04-2015.  
