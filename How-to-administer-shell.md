@@ -23,11 +23,23 @@ This will create the following config files in /opt/prodiguer/ops/config:
 &nbsp;&nbsp;&nbsp;1. prodiguer.json  
 &nbsp;&nbsp;&nbsp;2. prodiguer.sh  
 
-This will create an environment variable:  
+This will create a file containing environment variables:  
 &nbsp;&nbsp;&nbsp;$HOME/.prodiguer_server  
 
-It is also worth reviewing your $HOME/.bash_profile. 
+You should add the following lines to your $HOME/.bash_profile file:
+```
+# --------------------------------------------------------------------
+# Prodiguer server settings
+# --------------------------------------------------------------------
+# Prodiguer: server environment vars
+source $HOME/.prodiguer_server
 
+# Prodiguer: server aliases
+source $PRODIGUER_HOME/aliases.sh
+
+# Prodiguer: server python path
+export PYTHONPATH=$PYTHONPATH:$PRODIGUER_HOME/repos/prodiguer-server 
+```
 **Step 5: Run installer**
 ```
 prodiguer-stack-install
