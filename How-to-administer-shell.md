@@ -6,18 +6,18 @@ yum install git
 
 **Step 2: Download source code from GitHub**
 ```
-cd YOUR_WORKING_DIRECTORY  
+cd /opt  
 git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 ```
 
 **Step 3: Activate aliases**  
 To activate Prodiguer command line aliases:
 ```
-source ./prodiguer/aliases.sh
+source /opt/prodiguer/aliases.sh
 ```
 To make Prodiguer commands available from your shell add the following line to your bash profile file ($HOME/.bash_profile):
 ```
-test -f YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases && source YOUR_WORKING_DIRECTORY/prodiguer/exec.aliases
+source /opt/prodiguer/aliases.sh
 ```
 
 **Step 4: Install system dependencies**
