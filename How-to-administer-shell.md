@@ -19,12 +19,11 @@ Note - You are advised to add this to your bash profile file ($HOME/.bash_profil
 ```
 prodiguer-stack-bootstrap
 ```
-This will create the following config files in /opt/prodiguer/ops/config:  
-&nbsp;&nbsp;&nbsp;1. prodiguer.json  
-&nbsp;&nbsp;&nbsp;2. prodiguer.sh  
-
 This will create a file containing environment variables:  
 &nbsp;&nbsp;&nbsp;$HOME/.prodiguer_server  
+
+The environment variables are pushed into the main Prodiguer config file:  
+&nbsp;&nbsp;&nbsp;/opt/prodiguer/ops/config/prodiguer.json  
 
 You should add the following lines to your $HOME/.bash_profile file:
 ```
