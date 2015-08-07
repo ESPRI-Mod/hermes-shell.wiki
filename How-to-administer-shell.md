@@ -22,7 +22,9 @@ prodiguer-stack-bootstrap
 This will create the following config files in ./prodiguer/ops/config:  
 &nbsp;&nbsp;&nbsp;1. prodiguer.json  
 &nbsp;&nbsp;&nbsp;2. prodiguer.sh  
-If you plan to run server side processes then you will need to edit these file to reflect the setup of your environment.
+
+This will create an environment variable:  
+&nbsp;&nbsp;&nbsp;$HOME/.prodiguer_server   
 
 **Step 5: Run installer**
 ```
