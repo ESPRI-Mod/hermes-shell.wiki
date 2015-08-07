@@ -1,6 +1,5 @@
 ## Installing  
-**Pre-requisite: git**
-Ensure that the git client is installed upon your system.  
+**Pre-requisite: **  Ensure that the git client is installed upon your system.  
 
 **Step 1: Download source code from GitHub**
 ```
