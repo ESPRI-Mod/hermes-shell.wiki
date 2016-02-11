@@ -9,15 +9,15 @@ cd /opt
 git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
 ```
 
-**Step 2: Activate aliases**  
+**Step 2: Activate shell**  
 ```
-source /opt/prodiguer/aliases.sh
+source /opt/prodiguer/activate
 ```
 Note - You are advised to add this to your bash profile file ($HOME/.bash_profile):
 
-**Step 3: Run bootstrapper**
+**Step 3: Run installer**
 ```
-prodiguer-stack-bootstrap
+prodiguer-stack-install
 ```
 This will create a file containing environment variables:  
 &nbsp;&nbsp;&nbsp;$HOME/.prodiguer_server  
