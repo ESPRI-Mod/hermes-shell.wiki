@@ -15,7 +15,7 @@ source /opt/hermes/activate
 ```
 Note - You are advised to add this to your bash profile file ($HOME/.bash_profile):
 
-**Step 3: Run installer**
+**Step 3: Install stack**
 ```
 hermes-stack-install
 ```
