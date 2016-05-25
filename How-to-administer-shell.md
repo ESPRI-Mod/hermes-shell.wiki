@@ -19,6 +19,10 @@ Note - You are advised to add this to your bash profile file ($HOME/.bash_profil
 ```
 hermes-stack-install
 ```
+**Step 4: Install environment variables**
+```
+hermes-stack-install-environment-vars
+```
 This will create a file containing environment variables:  
 &nbsp;&nbsp;&nbsp;$HOME/.hermes  
 
