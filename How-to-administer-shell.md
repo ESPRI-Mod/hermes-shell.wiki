@@ -43,10 +43,6 @@ source $HERMES_HOME/activate
 # HERMES: server python path
 export PYTHONPATH=$PYTHONPATH:$HERMES_HOME/repos/hermes-server 
 ```
-**Step 5: Run installer**
-```
-hermes-stack-install
-```
 ## Updating
 To update only the source code then:  
 ```
