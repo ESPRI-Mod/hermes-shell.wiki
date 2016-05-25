@@ -22,21 +22,21 @@ hermes-stack-install
 This will create a file containing environment variables:  
 &nbsp;&nbsp;&nbsp;$HOME/.hermes  
 
-The environment variables are pushed into the main Prodiguer config file:  
+The environment variables are pushed into the main HERMES config file:  
 &nbsp;&nbsp;&nbsp;/opt/prodiguer/ops/config/hermes.json  
 
 You should add the following lines to your $HOME/.bash_profile file:
 ```
 # --------------------------------------------------------------------
-# Prodiguer server settings
+# HERMES server settings
 # --------------------------------------------------------------------
-# Prodiguer: server environment vars
+# HERMES: server environment vars
 source $HOME/.hermes
 
-# Prodiguer: server aliases
+# HERMES: server aliases
 source $HERMES_HOME/activate
 
-# Prodiguer: server python path
+# HERMES: server python path
 export PYTHONPATH=$PYTHONPATH:$HERMES_HOME/repos/hermes-server 
 ```
 **Step 5: Run installer**
