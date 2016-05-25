@@ -6,24 +6,24 @@ Ensure that the git client is installed upon your system.
 **Step 1: Download source code from GitHub**
 ```
 cd /opt  
-git clone https://github.com/Prodiguer/prodiguer-shell.git prodiguer
+git clone https://github.com/Prodiguer/hermes-shell.git hermes
 ```
 
 **Step 2: Activate shell**  
 ```
-source /opt/prodiguer/activate
+source /opt/hermes/activate
 ```
 Note - You are advised to add this to your bash profile file ($HOME/.bash_profile):
 
 **Step 3: Run installer**
 ```
-prodiguer-stack-install
+hermes-stack-install
 ```
 This will create a file containing environment variables:  
-&nbsp;&nbsp;&nbsp;$HOME/.prodiguer_server  
+&nbsp;&nbsp;&nbsp;$HOME/.hermes  
 
 The environment variables are pushed into the main Prodiguer config file:  
-&nbsp;&nbsp;&nbsp;/opt/prodiguer/ops/config/prodiguer.json  
+&nbsp;&nbsp;&nbsp;/opt/prodiguer/ops/config/hermes.json  
 
 You should add the following lines to your $HOME/.bash_profile file:
 ```
@@ -31,29 +31,29 @@ You should add the following lines to your $HOME/.bash_profile file:
 # Prodiguer server settings
 # --------------------------------------------------------------------
 # Prodiguer: server environment vars
-source $HOME/.prodiguer_server
+source $HOME/.hermes
 
 # Prodiguer: server aliases
-source $PRODIGUER_HOME/aliases.sh
+source $HERMES_HOME/activate
 
 # Prodiguer: server python path
-export PYTHONPATH=$PYTHONPATH:$PRODIGUER_HOME/repos/prodiguer-server 
+export PYTHONPATH=$PYTHONPATH:$HERMES_HOME/repos/hermes-server 
 ```
 **Step 5: Run installer**
 ```
-prodiguer-stack-install
+hermes-stack-install
 ```
 ## Updating
 To update only the source code then:  
 ```
-prodiguer-stack-update-source
+hermes-stack-update-source
 ```
 To update the source code and virtual environment(s) then:
 ```
-prodiguer-stack-update
+hermes-stack-update
 ```
 ## Uninstalling
 To uninstall the full stack including virtual environment(s) then:
 ```
-prodiguer-stack-uninstall
+hermes-stack-uninstall
 ```
