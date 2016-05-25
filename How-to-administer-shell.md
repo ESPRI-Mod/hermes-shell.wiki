@@ -23,7 +23,7 @@ This will create a file containing environment variables:
 &nbsp;&nbsp;&nbsp;$HOME/.hermes  
 
 The environment variables are pushed into the main HERMES config file:  
-&nbsp;&nbsp;&nbsp;/opt/prodiguer/ops/config/hermes.json  
+&nbsp;&nbsp;&nbsp;/opt/hermes/ops/config/hermes.json  
 
 You should add the following lines to your $HOME/.bash_profile file:
 ```
